@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\IIC final year\\dotnet\\Week_7_workshop\\Week_7_workshop\\Week_7_workshop\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\scopedcss\\bundle\\Week_7_workshop.styles.css",
+      "PackagePath": "staticwebassets\\Week_7_workshop.styles.css"
+    },
+    {
+      "Id": "D:\\IIC final year\\dotnet\\Week_7_workshop\\Week_7_workshop\\Week_7_workshop\\wwwroot\\Images\\college.jpg",
+      "PackagePath": "staticwebassets\\Images\\college.jpg"
+    },
+    {
+      "Id": "D:\\IIC final year\\dotnet\\Week_7_workshop\\Week_7_workshop\\Week_7_workshop\\wwwroot\\Images\\student.jpg",
+      "PackagePath": "staticwebassets\\Images\\student.jpg"
+    },
+    {
+      "Id": "D:\\IIC final year\\dotnet\\Week_7_workshop\\Week_7_workshop\\Week_7_workshop\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "D:\\IIC final year\\dotnet\\Week_7_workshop\\Week_7_workshop\\Week_7_workshop\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\IIC final year\\dotnet\\Week_7_workshop\\Week_7_workshop\\Week_7_workshop\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\IIC final year\\dotnet\\Week_7_workshop\\Week_7_workshop\\Week_7_workshop\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.Week_7_workshop.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.Week_7_workshop.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.build.Week_7_workshop.props",
+      "PackagePath": "build\\Week_7_workshop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.buildMultiTargeting.Week_7_workshop.props",
+      "PackagePath": "buildMultiTargeting\\Week_7_workshop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.buildTransitive.Week_7_workshop.props",
+      "PackagePath": "buildTransitive\\Week_7_workshop.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

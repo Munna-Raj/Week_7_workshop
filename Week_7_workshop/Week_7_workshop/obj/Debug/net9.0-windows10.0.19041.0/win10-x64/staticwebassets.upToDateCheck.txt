@@ -1,0 +1,10 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\Images\college.jpg
+wwwroot\Images\student.jpg
+wwwroot\index.html
+D:\IIC final year\dotnet\Week_7_workshop\Week_7_workshop\Week_7_workshop\wwwroot\css\app.css
+D:\IIC final year\dotnet\Week_7_workshop\Week_7_workshop\Week_7_workshop\wwwroot\css\bootstrap\bootstrap.min.css
+D:\IIC final year\dotnet\Week_7_workshop\Week_7_workshop\Week_7_workshop\wwwroot\css\bootstrap\bootstrap.min.css.map
+D:\IIC final year\dotnet\Week_7_workshop\Week_7_workshop\Week_7_workshop\wwwroot\index.html

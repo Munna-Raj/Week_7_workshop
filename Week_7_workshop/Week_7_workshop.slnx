@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Week_7_workshop/Week_7_workshop.csproj">
+    <Deploy />
+  </Project>
+</Solution>
